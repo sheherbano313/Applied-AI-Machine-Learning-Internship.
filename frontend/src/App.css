@@ -1,0 +1,24 @@
+/* AI Resume Matcher custom styles */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  aside {
+    display: none;
+  }
+
+  main {
+    margin-left: 0 !important;
+    padding: 20px !important;
+  }
+}
