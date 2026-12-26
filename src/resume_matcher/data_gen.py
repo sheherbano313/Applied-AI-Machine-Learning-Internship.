@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 import random
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 
 
 CITIES = [
@@ -27,6 +27,11 @@ SKILLS = [
     "React",
     "Node.js",
     "NodeJS",
+    "Vue.js",
+    "Vue3",
+    "sklearn",
+    "Postgres",
+    "PostgreSQL",
     "TensorFlow",
     "PyTorch",
     "Scikit-learn",
@@ -51,15 +56,15 @@ END_DATE = datetime(2026, 6, 30)
 
 
 def random_timestamp(rng, month):
-    """Generate a timestamp within a selected month."""
+    """Generate a UTC timestamp within a selected month."""
     year = START_DATE.year
 
     if month == 12:
-        next_month = datetime(year + 1, 1, 1)
+        next_month = datetime(year + 1, 1, 1, tzinfo=timezone.utc)
     else:
-        next_month = datetime(year, month + 1, 1)
+        next_month = datetime(year, month + 1, 1, tzinfo=timezone.utc)
 
-    first_day = datetime(year, month, 1)
+    first_day = datetime(year, month, 1, tzinfo=timezone.utc)
     days = (next_month - first_day).days
 
     random_day = rng.randrange(days)
@@ -72,7 +77,26 @@ def random_timestamp(rng, month):
         minutes=random_minute,
     )
 
-    return timestamp.isoformat()
+    return timestamp.isoformat().replace("+00:00", "Z")
+
+
+def random_timestamp_after(rng, timestamp):
+    """Generate a UTC timestamp later in the same month as timestamp."""
+    created_at = datetime.fromisoformat(timestamp.replace("Z", "+00:00"))
+    if created_at.month == 12:
+        next_month = datetime(
+            created_at.year + 1, 1, 1, tzinfo=timezone.utc
+        )
+    else:
+        next_month = datetime(
+            created_at.year, created_at.month + 1, 1, tzinfo=timezone.utc
+        )
+
+    remaining_seconds = int((next_month - created_at).total_seconds())
+    applied_at = created_at + timedelta(
+        seconds=rng.randrange(remaining_seconds)
+    )
+    return applied_at.isoformat().replace("+00:00", "Z")
 
 
 def generate_dataset(seed=42):
@@ -150,16 +174,11 @@ def generate_dataset(seed=42):
 
     outcomes = []
 
-    for outcome_number, (candidate, job) in enumerate(
-        selected_pairs
-    ):
-
-        month = ((outcome_number % 6) + 1)
-
+    for candidate, job in selected_pairs:
         outcomes.append({
             "candidate_id": candidate["candidate_id"],
             "job_id": job["job_id"],
-            "applied_at": random_timestamp(rng, month),
+            "applied_at": random_timestamp_after(rng, job["created_at"]),
             "shortlisted": rng.randint(0, 1),
         })
 
@@ -182,7 +201,13 @@ def save_dataset(data, output_dir="data/synthetic"):
         with file_path.open("w", encoding="utf-8", newline="\n") as file:
             for record in records:
                 file.write(
-                    json.dumps(record, ensure_ascii=False) + "\n"
+                    json.dumps(record, ensure_ascii=False, sort_keys=True) + "\n"
                 )
 
     print(f"Dataset files saved to: {output_path}")
+
+
+def write_dataset(output_dir, seed=42):
+    """Generate and write reproducible JSONL dataset files."""
+    data = generate_dataset(seed=seed)
+    save_dataset(data, output_dir=output_dir)
