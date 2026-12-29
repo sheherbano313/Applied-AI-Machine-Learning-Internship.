@@ -1,4 +1,11 @@
-from src.resume_matcher.data_gen import generate_dataset, write_dataset
+from src.matcher.data_gen import generate_dataset, write_dataset
+
+
+def test_generate_dataset_is_reproducible_with_seed_42():
+    run1 = generate_dataset(seed=42)
+    run2 = generate_dataset(seed=42)
+
+    assert run1 == run2
 
 
 def test_seed_42_writes_byte_identical_jsonl(tmp_path):
@@ -52,9 +59,10 @@ def test_dataset_schema_and_timestamps():
         for skill in job["required_skills"] + job["preferred_skills"]
     )
     assert {
-        "Node.js", "NodeJS", "Vue.js", "Vue3", "sklearn",
-        "Postgres", "PostgreSQL",
+        "Python", "python ", "Node.js", "NodeJS", "Vue.js", "Vue3",
+        "sklearn", "Postgres", "PostgreSQL",
     }.issubset(all_skills)
+    assert any(not candidate["raw_skills"] for candidate in data["candidates"])
     assert {job["created_at"][5:7] for job in jobs.values()} == {
         "01", "02", "03", "04", "05", "06"
     }

@@ -1,3 +1,3 @@
-from .data_gen import generate_dataset, write_dataset
+from src.matcher.data_gen import generate_dataset, save_dataset, write_dataset
 
-__all__ = ["generate_dataset", "write_dataset"]
+__all__ = ["generate_dataset", "save_dataset", "write_dataset"]

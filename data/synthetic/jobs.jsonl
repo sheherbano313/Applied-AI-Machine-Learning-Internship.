@@ -1,60 +1,60 @@
-{"job_id": "JOB-001", "title": "NLP Engineer", "required_skills": ["Django", "Docker"], "preferred_skills": ["machine learning "], "created_at": "2026-01-15T17:08:00"}
-{"job_id": "JOB-002", "title": "Software Engineer", "required_skills": ["Java", "Git", "Machine Learning", "FastAPI"], "preferred_skills": ["NLP", "NodeJS", "TensorFlow"], "created_at": "2026-02-25T13:52:00"}
-{"job_id": "JOB-003", "title": "Junior ML Engineer", "required_skills": ["Java", "Machine Learning", "machine learning ", "NodeJS"], "preferred_skills": ["TensorFlow"], "created_at": "2026-03-22T16:22:00"}
-{"job_id": "JOB-004", "title": "Python Developer", "required_skills": ["machine learning ", "Machine Learning"], "preferred_skills": ["NodeJS", "Docker"], "created_at": "2026-04-27T03:33:00"}
-{"job_id": "JOB-005", "title": "Backend Developer", "required_skills": ["Node.js", "machine learning "], "preferred_skills": ["FastAPI"], "created_at": "2026-05-12T16:57:00"}
-{"job_id": "JOB-006", "title": "Data Scientist", "required_skills": ["Java", "React", "SQL"], "preferred_skills": ["TensorFlow", "FastAPI", "Machine Learning"], "created_at": "2026-06-20T17:05:00"}
-{"job_id": "JOB-007", "title": "Python Developer", "required_skills": ["machine learning ", "Machine Learning", "Java", "NodeJS"], "preferred_skills": ["Docker", "Scikit-learn", "React"], "created_at": "2026-01-27T00:05:00"}
-{"job_id": "JOB-008", "title": "Python Developer", "required_skills": ["React", "FastAPI"], "preferred_skills": ["Django", "TensorFlow", "PyTorch"], "created_at": "2026-02-16T20:34:00"}
-{"job_id": "JOB-009", "title": "AI Engineer", "required_skills": ["Node.js", "Docker", "SQL"], "preferred_skills": ["Django", "machine learning ", "React"], "created_at": "2026-03-23T01:10:00"}
-{"job_id": "JOB-010", "title": "Machine Learning Engineer", "required_skills": ["Scikit-learn", "Docker", "Django"], "preferred_skills": ["machine learning "], "created_at": "2026-04-11T22:20:00"}
-{"job_id": "JOB-011", "title": "AI Engineer", "required_skills": ["TensorFlow", "PyTorch", "Java", "Docker"], "preferred_skills": ["Node.js", "Git"], "created_at": "2026-05-11T07:29:00"}
-{"job_id": "JOB-012", "title": "AI Engineer", "required_skills": ["React", "NLP"], "preferred_skills": ["Java"], "created_at": "2026-06-02T09:24:00"}
-{"job_id": "JOB-013", "title": "NLP Engineer", "required_skills": ["Scikit-learn", "Django", "Git", "Java"], "preferred_skills": ["TensorFlow", "NLP"], "created_at": "2026-01-07T05:31:00"}
-{"job_id": "JOB-014", "title": "Software Engineer", "required_skills": ["NLP", "Docker", "Git", "Machine Learning"], "preferred_skills": ["Python", "python "], "created_at": "2026-02-17T14:15:00"}
-{"job_id": "JOB-015", "title": "Junior ML Engineer", "required_skills": ["TensorFlow", "python "], "preferred_skills": ["machine learning "], "created_at": "2026-03-20T20:43:00"}
-{"job_id": "JOB-016", "title": "Machine Learning Engineer", "required_skills": ["Node.js", "Python", "Scikit-learn"], "preferred_skills": ["Django"], "created_at": "2026-04-29T08:46:00"}
-{"job_id": "JOB-017", "title": "Backend Developer", "required_skills": ["PyTorch", "TensorFlow", "Python"], "preferred_skills": ["python ", "NodeJS"], "created_at": "2026-05-12T17:18:00"}
-{"job_id": "JOB-018", "title": "AI Engineer", "required_skills": ["PyTorch", "NLP"], "preferred_skills": ["Machine Learning", "Docker", "Node.js"], "created_at": "2026-06-05T03:25:00"}
-{"job_id": "JOB-019", "title": "Software Engineer", "required_skills": ["NodeJS", "TensorFlow", "PyTorch"], "preferred_skills": ["SQL"], "created_at": "2026-01-17T01:02:00"}
-{"job_id": "JOB-020", "title": "Machine Learning Engineer", "required_skills": ["Machine Learning", "NodeJS"], "preferred_skills": ["Node.js", "React"], "created_at": "2026-02-20T16:08:00"}
-{"job_id": "JOB-021", "title": "NLP Engineer", "required_skills": ["NodeJS", "machine learning ", "FastAPI"], "preferred_skills": ["NLP", "Machine Learning", "PyTorch"], "created_at": "2026-03-17T16:34:00"}
-{"job_id": "JOB-022", "title": "NLP Engineer", "required_skills": ["Node.js", "Docker", "Scikit-learn"], "preferred_skills": ["machine learning "], "created_at": "2026-04-22T03:26:00"}
-{"job_id": "JOB-023", "title": "Backend Developer", "required_skills": ["Node.js", "Python", "Git", "Django"], "preferred_skills": ["Scikit-learn", "PyTorch"], "created_at": "2026-05-24T01:37:00"}
-{"job_id": "JOB-024", "title": "AI Engineer", "required_skills": ["machine learning ", "PyTorch", "Java"], "preferred_skills": ["Machine Learning", "Python", "TensorFlow"], "created_at": "2026-06-07T00:28:00"}
-{"job_id": "JOB-025", "title": "Junior ML Engineer", "required_skills": ["Scikit-learn", "Machine Learning", "FastAPI"], "preferred_skills": ["SQL", "React", "NodeJS"], "created_at": "2026-01-28T23:46:00"}
-{"job_id": "JOB-026", "title": "Software Engineer", "required_skills": ["Machine Learning", "FastAPI"], "preferred_skills": ["Django", "PyTorch", "Node.js"], "created_at": "2026-02-11T05:29:00"}
-{"job_id": "JOB-027", "title": "Junior ML Engineer", "required_skills": ["NodeJS", "TensorFlow", "Git", "PyTorch"], "preferred_skills": ["Scikit-learn", "Docker", "Machine Learning"], "created_at": "2026-03-07T07:17:00"}
-{"job_id": "JOB-028", "title": "Junior ML Engineer", "required_skills": ["Node.js", "Django", "Machine Learning", "PyTorch"], "preferred_skills": ["Docker", "SQL"], "created_at": "2026-04-11T15:22:00"}
-{"job_id": "JOB-029", "title": "NLP Engineer", "required_skills": ["React", "Node.js", "python ", "Docker"], "preferred_skills": ["TensorFlow", "Django", "NLP"], "created_at": "2026-05-31T04:18:00"}
-{"job_id": "JOB-030", "title": "Data Scientist", "required_skills": ["Node.js", "Java"], "preferred_skills": ["Git", "React"], "created_at": "2026-06-24T15:13:00"}
-{"job_id": "JOB-031", "title": "Backend Developer", "required_skills": ["React", "Git"], "preferred_skills": ["python "], "created_at": "2026-01-08T01:42:00"}
-{"job_id": "JOB-032", "title": "Junior ML Engineer", "required_skills": ["Django", "Git", "Python", "python "], "preferred_skills": ["React", "NLP"], "created_at": "2026-02-04T21:49:00"}
-{"job_id": "JOB-033", "title": "Junior ML Engineer", "required_skills": ["Python", "machine learning "], "preferred_skills": ["PyTorch", "Node.js"], "created_at": "2026-03-21T06:48:00"}
-{"job_id": "JOB-034", "title": "AI Engineer", "required_skills": ["NodeJS", "Node.js", "Git"], "preferred_skills": ["NLP"], "created_at": "2026-04-21T18:14:00"}
-{"job_id": "JOB-035", "title": "Software Engineer", "required_skills": ["python ", "machine learning ", "FastAPI", "Scikit-learn"], "preferred_skills": ["Python"], "created_at": "2026-05-26T15:11:00"}
-{"job_id": "JOB-036", "title": "Data Scientist", "required_skills": ["Node.js", "python ", "Python", "Machine Learning"], "preferred_skills": ["Scikit-learn", "SQL", "React"], "created_at": "2026-06-15T20:34:00"}
-{"job_id": "JOB-037", "title": "AI Engineer", "required_skills": ["Docker", "Machine Learning", "Scikit-learn", "React"], "preferred_skills": ["machine learning ", "SQL"], "created_at": "2026-01-11T05:46:00"}
-{"job_id": "JOB-038", "title": "Backend Developer", "required_skills": ["React", "machine learning ", "Python"], "preferred_skills": ["Django", "Docker", "FastAPI"], "created_at": "2026-02-06T19:54:00"}
-{"job_id": "JOB-039", "title": "AI Engineer", "required_skills": ["PyTorch", "Scikit-learn", "React", "machine learning "], "preferred_skills": ["Django"], "created_at": "2026-03-06T04:30:00"}
-{"job_id": "JOB-040", "title": "Data Scientist", "required_skills": ["Django", "Python", "Machine Learning"], "preferred_skills": ["machine learning ", "NodeJS"], "created_at": "2026-04-11T09:37:00"}
-{"job_id": "JOB-041", "title": "AI Engineer", "required_skills": ["Python", "React", "NodeJS", "machine learning "], "preferred_skills": ["Machine Learning", "python ", "NLP"], "created_at": "2026-05-15T09:10:00"}
-{"job_id": "JOB-042", "title": "Data Scientist", "required_skills": ["Git", "Node.js", "TensorFlow"], "preferred_skills": ["PyTorch"], "created_at": "2026-06-12T19:14:00"}
-{"job_id": "JOB-043", "title": "NLP Engineer", "required_skills": ["Machine Learning", "Docker"], "preferred_skills": ["React"], "created_at": "2026-01-14T22:35:00"}
-{"job_id": "JOB-044", "title": "Junior ML Engineer", "required_skills": ["FastAPI", "Django", "NodeJS"], "preferred_skills": ["Git", "Docker", "python "], "created_at": "2026-02-17T22:23:00"}
-{"job_id": "JOB-045", "title": "Machine Learning Engineer", "required_skills": ["SQL", "python "], "preferred_skills": ["Git", "NodeJS", "machine learning "], "created_at": "2026-03-06T10:54:00"}
-{"job_id": "JOB-046", "title": "Junior ML Engineer", "required_skills": ["NLP", "SQL", "NodeJS", "Docker"], "preferred_skills": ["TensorFlow", "React", "python "], "created_at": "2026-04-26T01:29:00"}
-{"job_id": "JOB-047", "title": "Junior ML Engineer", "required_skills": ["Git", "Scikit-learn"], "preferred_skills": ["Node.js", "Python"], "created_at": "2026-05-22T09:46:00"}
-{"job_id": "JOB-048", "title": "Backend Developer", "required_skills": ["PyTorch", "React"], "preferred_skills": ["Scikit-learn"], "created_at": "2026-06-19T02:02:00"}
-{"job_id": "JOB-049", "title": "Junior ML Engineer", "required_skills": ["TensorFlow", "Java", "React"], "preferred_skills": ["python "], "created_at": "2026-01-02T09:26:00"}
-{"job_id": "JOB-050", "title": "Junior ML Engineer", "required_skills": ["Machine Learning", "Scikit-learn"], "preferred_skills": ["Git", "Django"], "created_at": "2026-02-28T12:24:00"}
-{"job_id": "JOB-051", "title": "Software Engineer", "required_skills": ["Machine Learning", "TensorFlow"], "preferred_skills": ["Java"], "created_at": "2026-03-17T04:46:00"}
-{"job_id": "JOB-052", "title": "Software Engineer", "required_skills": ["Python", "Git"], "preferred_skills": ["React", "TensorFlow"], "created_at": "2026-04-18T12:52:00"}
-{"job_id": "JOB-053", "title": "Backend Developer", "required_skills": ["Django", "NLP"], "preferred_skills": ["Java", "Machine Learning"], "created_at": "2026-05-30T23:48:00"}
-{"job_id": "JOB-054", "title": "Backend Developer", "required_skills": ["python ", "Scikit-learn"], "preferred_skills": ["NLP", "Python", "Machine Learning"], "created_at": "2026-06-03T03:38:00"}
-{"job_id": "JOB-055", "title": "Python Developer", "required_skills": ["NLP", "python "], "preferred_skills": ["PyTorch"], "created_at": "2026-01-13T14:14:00"}
-{"job_id": "JOB-056", "title": "NLP Engineer", "required_skills": ["FastAPI", "python ", "Java", "React"], "preferred_skills": ["machine learning ", "Docker"], "created_at": "2026-02-19T19:49:00"}
-{"job_id": "JOB-057", "title": "Data Scientist", "required_skills": ["NodeJS", "Django", "Machine Learning", "Java"], "preferred_skills": ["PyTorch", "machine learning ", "Node.js"], "created_at": "2026-03-09T01:35:00"}
-{"job_id": "JOB-058", "title": "Software Engineer", "required_skills": ["machine learning ", "Scikit-learn", "React", "Django"], "preferred_skills": ["FastAPI"], "created_at": "2026-04-26T16:20:00"}
-{"job_id": "JOB-059", "title": "Junior ML Engineer", "required_skills": ["Scikit-learn", "Git", "Java", "Machine Learning"], "preferred_skills": ["SQL", "NodeJS"], "created_at": "2026-05-08T07:19:00"}
-{"job_id": "JOB-060", "title": "Machine Learning Engineer", "required_skills": ["Machine Learning", "NLP", "Docker", "Python"], "preferred_skills": ["React", "Git", "NodeJS"], "created_at": "2026-06-13T07:16:00"}
+{"created_at": "2026-01-19T04:33:00Z", "job_id": "JOB-001", "preferred_skills": ["Vue.js", "PostgreSQL"], "required_skills": ["Git", "Postgres"], "title": "AI Engineer"}
+{"created_at": "2026-02-24T05:31:00Z", "job_id": "JOB-002", "preferred_skills": ["Django", "SQL"], "required_skills": ["Vue3", "NodeJS", "Docker"], "title": "Python Developer"}
+{"created_at": "2026-03-23T15:12:00Z", "job_id": "JOB-003", "preferred_skills": ["Scikit-learn", "Django"], "required_skills": ["Vue3", "PyTorch", "SQL", "React"], "title": "Data Scientist"}
+{"created_at": "2026-04-26T21:54:00Z", "job_id": "JOB-004", "preferred_skills": ["Django", "TensorFlow"], "required_skills": ["Machine Learning", "Java"], "title": "AI Engineer"}
+{"created_at": "2026-05-23T22:59:00Z", "job_id": "JOB-005", "preferred_skills": ["NLP", "NodeJS", "Docker"], "required_skills": ["Git", "Vue.js", "Java"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-06-26T04:15:00Z", "job_id": "JOB-006", "preferred_skills": ["SQL"], "required_skills": ["Docker", "machine learning ", "Vue.js", "TensorFlow"], "title": "Backend Developer"}
+{"created_at": "2026-01-03T09:25:00Z", "job_id": "JOB-007", "preferred_skills": ["sklearn", "TensorFlow", "machine learning "], "required_skills": ["Python", "Vue.js", "PyTorch"], "title": "AI Engineer"}
+{"created_at": "2026-02-21T02:28:00Z", "job_id": "JOB-008", "preferred_skills": ["Machine Learning"], "required_skills": ["PostgreSQL", "TensorFlow", "sklearn", "Scikit-learn"], "title": "NLP Engineer"}
+{"created_at": "2026-03-25T04:27:00Z", "job_id": "JOB-009", "preferred_skills": ["NLP"], "required_skills": ["Git", "TensorFlow", "Vue.js"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-04-30T22:14:00Z", "job_id": "JOB-010", "preferred_skills": ["React", "Git"], "required_skills": ["python ", "SQL", "TensorFlow", "Machine Learning"], "title": "NLP Engineer"}
+{"created_at": "2026-05-05T20:19:00Z", "job_id": "JOB-011", "preferred_skills": ["Django", "Docker"], "required_skills": ["TensorFlow", "Node.js", "Java"], "title": "Data Scientist"}
+{"created_at": "2026-06-22T19:46:00Z", "job_id": "JOB-012", "preferred_skills": ["machine learning "], "required_skills": ["PyTorch", "Java", "TensorFlow", "Docker"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-01-21T06:49:00Z", "job_id": "JOB-013", "preferred_skills": ["SQL"], "required_skills": ["NodeJS", "Scikit-learn", "python ", "Python"], "title": "Data Scientist"}
+{"created_at": "2026-02-16T07:51:00Z", "job_id": "JOB-014", "preferred_skills": ["Git", "NodeJS"], "required_skills": ["sklearn", "NLP", "Docker", "Python"], "title": "Data Scientist"}
+{"created_at": "2026-03-16T14:13:00Z", "job_id": "JOB-015", "preferred_skills": ["python ", "FastAPI", "Scikit-learn"], "required_skills": ["Vue3", "Node.js", "Postgres", "Java"], "title": "Software Engineer"}
+{"created_at": "2026-04-25T11:32:00Z", "job_id": "JOB-016", "preferred_skills": ["Vue3", "sklearn", "Postgres"], "required_skills": ["NLP", "Machine Learning", "NodeJS"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-05-08T04:06:00Z", "job_id": "JOB-017", "preferred_skills": ["Vue.js"], "required_skills": ["SQL", "NodeJS", "Django", "Postgres"], "title": "Junior ML Engineer"}
+{"created_at": "2026-06-30T18:46:00Z", "job_id": "JOB-018", "preferred_skills": ["PostgreSQL", "Django", "machine learning "], "required_skills": ["Node.js", "Vue3"], "title": "NLP Engineer"}
+{"created_at": "2026-01-01T02:25:00Z", "job_id": "JOB-019", "preferred_skills": ["PyTorch", "Scikit-learn", "Vue.js"], "required_skills": ["FastAPI", "machine learning ", "PostgreSQL"], "title": "Junior ML Engineer"}
+{"created_at": "2026-02-16T19:56:00Z", "job_id": "JOB-020", "preferred_skills": ["python ", "Git"], "required_skills": ["Postgres", "Django", "FastAPI", "Scikit-learn"], "title": "Data Scientist"}
+{"created_at": "2026-03-05T08:46:00Z", "job_id": "JOB-021", "preferred_skills": ["SQL"], "required_skills": ["Git", "PostgreSQL", "Node.js", "PyTorch"], "title": "Software Engineer"}
+{"created_at": "2026-04-12T17:18:00Z", "job_id": "JOB-022", "preferred_skills": ["Java", "Docker"], "required_skills": ["Vue3", "Vue.js", "python "], "title": "Backend Developer"}
+{"created_at": "2026-05-05T03:25:00Z", "job_id": "JOB-023", "preferred_skills": ["NLP", "React"], "required_skills": ["Vue3", "TensorFlow"], "title": "AI Engineer"}
+{"created_at": "2026-06-17T01:02:00Z", "job_id": "JOB-024", "preferred_skills": ["FastAPI"], "required_skills": ["NodeJS", "PyTorch", "Vue.js"], "title": "Software Engineer"}
+{"created_at": "2026-01-20T16:08:00Z", "job_id": "JOB-025", "preferred_skills": ["Scikit-learn", "TensorFlow"], "required_skills": ["Machine Learning", "NodeJS"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-02-23T18:19:00Z", "job_id": "JOB-026", "preferred_skills": ["Vue.js", "Vue3"], "required_skills": ["NLP", "NodeJS", "machine learning "], "title": "Junior ML Engineer"}
+{"created_at": "2026-03-20T15:16:00Z", "job_id": "JOB-027", "preferred_skills": ["Machine Learning", "TensorFlow", "Vue3"], "required_skills": ["Python", "Vue.js", "NodeJS"], "title": "Python Developer"}
+{"created_at": "2026-04-05T21:15:00Z", "job_id": "JOB-028", "preferred_skills": ["Docker"], "required_skills": ["Scikit-learn", "Django", "python ", "PostgreSQL"], "title": "Software Engineer"}
+{"created_at": "2026-05-11T13:09:00Z", "job_id": "JOB-029", "preferred_skills": ["Python"], "required_skills": ["Scikit-learn", "SQL"], "title": "Junior ML Engineer"}
+{"created_at": "2026-06-18T10:42:00Z", "job_id": "JOB-030", "preferred_skills": ["Scikit-learn", "python ", "Machine Learning"], "required_skills": ["FastAPI", "sklearn", "TensorFlow"], "title": "Backend Developer"}
+{"created_at": "2026-01-18T11:43:00Z", "job_id": "JOB-031", "preferred_skills": ["PyTorch"], "required_skills": ["TensorFlow", "Vue3", "NodeJS"], "title": "NLP Engineer"}
+{"created_at": "2026-02-18T09:14:00Z", "job_id": "JOB-032", "preferred_skills": ["FastAPI", "Django"], "required_skills": ["Git", "Docker", "React", "NLP"], "title": "Data Scientist"}
+{"created_at": "2026-03-10T03:36:00Z", "job_id": "JOB-033", "preferred_skills": ["Scikit-learn", "sklearn"], "required_skills": ["Node.js", "FastAPI", "PostgreSQL"], "title": "Data Scientist"}
+{"created_at": "2026-04-12T14:41:00Z", "job_id": "JOB-034", "preferred_skills": ["python ", "NodeJS"], "required_skills": ["PyTorch", "Vue3", "Vue.js", "Machine Learning"], "title": "AI Engineer"}
+{"created_at": "2026-05-04T19:47:00Z", "job_id": "JOB-035", "preferred_skills": ["Docker", "Node.js"], "required_skills": ["PostgreSQL", "FastAPI", "PyTorch"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-06-04T13:21:00Z", "job_id": "JOB-036", "preferred_skills": ["Node.js"], "required_skills": ["Django", "python ", "Git", "TensorFlow"], "title": "Python Developer"}
+{"created_at": "2026-01-14T20:59:00Z", "job_id": "JOB-037", "preferred_skills": ["Docker"], "required_skills": ["PostgreSQL", "SQL", "Git", "Machine Learning"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-02-25T02:41:00Z", "job_id": "JOB-038", "preferred_skills": ["Vue.js", "NodeJS"], "required_skills": ["PostgreSQL", "Docker", "FastAPI"], "title": "Python Developer"}
+{"created_at": "2026-03-26T15:11:00Z", "job_id": "JOB-039", "preferred_skills": ["React", "Java"], "required_skills": ["Django", "PyTorch", "python ", "machine learning "], "title": "Software Engineer"}
+{"created_at": "2026-04-21T17:33:00Z", "job_id": "JOB-040", "preferred_skills": ["machine learning ", "sklearn", "Vue3"], "required_skills": ["Node.js", "python ", "Python", "Scikit-learn"], "title": "Junior ML Engineer"}
+{"created_at": "2026-05-06T23:29:00Z", "job_id": "JOB-041", "preferred_skills": ["Django", "SQL"], "required_skills": ["Machine Learning", "TensorFlow", "Postgres"], "title": "NLP Engineer"}
+{"created_at": "2026-06-27T13:32:00Z", "job_id": "JOB-042", "preferred_skills": ["Node.js", "Django"], "required_skills": ["React", "machine learning ", "Python", "NodeJS"], "title": "Software Engineer"}
+{"created_at": "2026-01-16T10:59:00Z", "job_id": "JOB-043", "preferred_skills": ["FastAPI"], "required_skills": ["Java", "Vue3", "Git"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-02-11T09:37:00Z", "job_id": "JOB-044", "preferred_skills": ["Node.js", "TensorFlow"], "required_skills": ["Python", "React"], "title": "Data Scientist"}
+{"created_at": "2026-03-15T09:10:00Z", "job_id": "JOB-045", "preferred_skills": ["Node.js", "Java"], "required_skills": ["Scikit-learn", "Python", "React", "Docker"], "title": "AI Engineer"}
+{"created_at": "2026-04-08T04:30:00Z", "job_id": "JOB-046", "preferred_skills": ["SQL", "NodeJS", "Vue3"], "required_skills": ["Git", "TensorFlow", "Node.js"], "title": "Backend Developer"}
+{"created_at": "2026-05-25T17:51:00Z", "job_id": "JOB-047", "preferred_skills": ["sklearn", "Scikit-learn"], "required_skills": ["Postgres", "NLP"], "title": "Junior ML Engineer"}
+{"created_at": "2026-06-17T22:23:00Z", "job_id": "JOB-048", "preferred_skills": ["Scikit-learn"], "required_skills": ["FastAPI", "Django", "Git", "NLP"], "title": "Junior ML Engineer"}
+{"created_at": "2026-01-19T17:09:00Z", "job_id": "JOB-049", "preferred_skills": ["NLP"], "required_skills": ["Scikit-learn", "SQL"], "title": "Backend Developer"}
+{"created_at": "2026-02-03T16:28:00Z", "job_id": "JOB-050", "preferred_skills": ["SQL", "FastAPI"], "required_skills": ["NodeJS", "TensorFlow"], "title": "Junior ML Engineer"}
+{"created_at": "2026-03-22T09:46:00Z", "job_id": "JOB-051", "preferred_skills": ["PostgreSQL", "TensorFlow", "python "], "required_skills": ["Postgres", "Machine Learning"], "title": "Junior ML Engineer"}
+{"created_at": "2026-04-02T13:22:00Z", "job_id": "JOB-052", "preferred_skills": ["FastAPI"], "required_skills": ["Vue3", "React"], "title": "AI Engineer"}
+{"created_at": "2026-05-06T04:49:00Z", "job_id": "JOB-053", "preferred_skills": ["Vue.js"], "required_skills": ["Java", "PyTorch", "python ", "PostgreSQL"], "title": "Software Engineer"}
+{"created_at": "2026-06-22T21:55:00Z", "job_id": "JOB-054", "preferred_skills": ["PostgreSQL", "Git"], "required_skills": ["Docker", "sklearn", "Vue.js", "Vue3"], "title": "AI Engineer"}
+{"created_at": "2026-01-17T04:46:00Z", "job_id": "JOB-055", "preferred_skills": ["Git"], "required_skills": ["Machine Learning", "Docker", "Vue.js", "SQL"], "title": "Software Engineer"}
+{"created_at": "2026-02-27T07:15:00Z", "job_id": "JOB-056", "preferred_skills": ["NLP", "PostgreSQL"], "required_skills": ["Python", "Node.js"], "title": "Software Engineer"}
+{"created_at": "2026-03-26T21:26:00Z", "job_id": "JOB-057", "preferred_skills": ["SQL"], "required_skills": ["Vue.js", "Machine Learning", "React"], "title": "Python Developer"}
+{"created_at": "2026-04-20T21:45:00Z", "job_id": "JOB-058", "preferred_skills": ["SQL"], "required_skills": ["Python", "Django", "FastAPI", "Java"], "title": "Junior ML Engineer"}
+{"created_at": "2026-05-25T01:08:00Z", "job_id": "JOB-059", "preferred_skills": ["TensorFlow", "Node.js"], "required_skills": ["Django", "python "], "title": "Backend Developer"}
+{"created_at": "2026-06-22T16:14:00Z", "job_id": "JOB-060", "preferred_skills": ["sklearn", "React", "Vue3"], "required_skills": ["Node.js", "Django", "Scikit-learn", "NodeJS"], "title": "Machine Learning Engineer"}

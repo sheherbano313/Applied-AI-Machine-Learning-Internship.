@@ -1,138 +1,56 @@
+# Resume Matcher AI - Week 1 Task 1
 
-# Resume Matcher AI
+This project generates a deterministic synthetic dataset for a resume-matching
+internship exercise. It runs locally on CPU and requires no paid API keys.
 
-An Applied AI & Machine Learning internship project
-that matches candidate profiles with relevant job postings.
+## Setup and run
 
-## Project Overview
+1. Create and activate a virtual environment:
 
-Resume Matcher AI is a six-week project covering:
+   ```powershell
+   python -m venv .venv
+   .venv\Scripts\Activate.ps1
+   ```
 
-- Synthetic recruitment data generation
-- SQL and resume parsing
-- Skill extraction and normalization
-- Machine learning-based job matching
-- Candidate ranking
-- FastAPI backend
-- Fairness and AI safety
-- Automated testing
+2. Install the pinned dependencies:
 
-## Technology Stack
+   ```powershell
+   python -m pip install -r requirements.txt
+   ```
 
-- Python 3.12
-- FastAPI
-- Pydantic
-- Scikit-learn
-- Pytest
-- Git and GitHub
+3. Generate the sample data and run its tests:
 
-## Project Structure
+   ```powershell
+   python generate_data.py
+   python -m pytest tests/test_data_gen.py -q
+   ```
+
+## Project layout
 
 ```text
-resume-matcher-ai/
-├── src/
-│   └── resume_matcher/
-│       ├── data_gen.py
-│       ├── taxonomy/
-│       ├── ranking/
-│       ├── safety/
-│       └── api/
-├── tests/
-│   └── test_data_gen.py
-├── data/
-│   └── synthetic/
-├── docs/
-│   ├── PROGRESS.md
-│   └── weekly/
-├── generate_data.py
-├── requirements.txt
-├── .gitignore
-└── README.md
+src/matcher/
+├── __init__.py
+└── data_gen.py
+tests/
+└── test_data_gen.py
+data/synthetic/
+├── candidates.jsonl
+├── jobs.jsonl
+└── outcomes.jsonl
 ```
 
-## Installation
+## Synthetic dataset
 
-### 1. Clone the repository
+The generator uses seed `42` by default and creates:
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd AI-ML-Internship
-```
-
-### 2. Install dependencies
-
-```bash
-python -m venv .venv
-```
-
-Activate on Windows Git Bash:
-
-```bash
-source .venv/Scripts/activate
-```
-
-Install packages:
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-### 3. Generate dataset and run tests
-
-```bash
-python generate_data.py
-```
-
-Run tests:
-
-```bash
-python -m pytest tests/ -v
-```
-
-## Week 1 Dataset
-
-The synthetic dataset contains:
-
-| Dataset | Records |
+| File | Records |
 |---|---:|
-| Candidates | 300 |
-| Job postings | 60 |
-| Application outcomes | 1,200 |
+| `data/synthetic/candidates.jsonl` | 300 |
+| `data/synthetic/jobs.jsonl` | 60 |
+| `data/synthetic/outcomes.jsonl` | 1,200 |
 
-### Dataset characteristics
+Candidates include varied experience, sparse skill lists, inconsistent casing,
+and skill aliases. Job and application timestamps span six months. Running the
+generator with the same seed produces byte-identical JSONL files.
 
-- Deterministic generation using seed 42.
-- Candidate experience ranging from fresh graduates to experienced professionals.
-- Mixed-case and inconsistent skill names.
-- Skill aliases such as Node.js and NodeJS.
-- Sparse candidate profiles.
-- Application timestamps spanning six months.
-
-### Generated files
-
-- data/synthetic/candidates.jsonl
-- data/synthetic/jobs.jsonl
-- data/synthetic/outcomes.jsonl
-
-## Testing
-
-Week 1 currently includes tests for:
-
-- Dataset reproducibility.
-- Expected record counts.
-- Different seeds producing different datasets.
-
-## Internship Roadmap
-
-- Week 1: Project Setup & Skill Data Plan
-- Week 2: SQL Features & Resume Parsing
-- Week 3: Matching Engine & FastAPI Backend
-- Week 4: Fairness Checks & Safe AI Advice
-- Week 5: Quality Tests, Red-Teaming & Documentation
-- Week 6: Final Release & Walkthrough
-
-## Data Privacy
-
-This project uses synthetic candidate and job data.
-No real personal resumes or private candidate information
-are required for Week 1.
+All candidate and job data is synthetic; no real personal information is used.
