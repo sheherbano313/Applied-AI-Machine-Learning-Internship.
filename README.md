@@ -1,7 +1,8 @@
-# Resume Matcher AI - Week 1 Task 1
+# Resume Matcher AI - Week 1
 
-This project generates a deterministic synthetic dataset for a resume-matching
-internship exercise. It runs locally on CPU and requires no paid API keys.
+This project includes a deterministic synthetic dataset and an engineering RFC
+for a resume-matching internship exercise. It runs locally on CPU and requires
+no paid API keys.
 
 ## Setup and run
 
@@ -31,6 +32,8 @@ internship exercise. It runs locally on CPU and requires no paid API keys.
 src/matcher/
 ├── __init__.py
 └── data_gen.py
+docs/
+└── RFC_WEEK1_TASK2.md
 tests/
 └── test_data_gen.py
 data/synthetic/
